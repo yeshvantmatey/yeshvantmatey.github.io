@@ -1,0 +1,89 @@
+/* ==========================================================================
+   Observatory & Field Atlas Theme Tokens
+   Frontier Research Lab Aesthetic: Nocturnal Observatory (Default) + Light Atlas
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Editorial & Display Type Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.02rem;
+  --text-lg: 1.15rem;
+  --text-xl: clamp(1.32rem, 2vw, 1.62rem);
+  --text-2xl: clamp(1.9rem, 3.1vw, 2.65rem);
+  --text-3xl: clamp(2.4rem, 4.4vw, 3.65rem);
+
+  /* Layout Rhythm */
+  --container-max: 1180px;
+  --nav-height: 70px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Light Mode — Crisp Editorial Field Atlas */
+  --bg: #f6f3ec;
+  --bg-band: #eeeadf;
+  --surface: #ffffff;
+  --surface-elevated: #fbf9f4;
+  --surface-subtle: #ebe6da;
+
+  --rule: rgba(25, 24, 22, 0.11);
+  --rule-strong: rgba(25, 24, 22, 0.22);
+
+  --ink: #171614;
+  --ink-secondary: #4c4841;
+  --ink-muted: #7a746a;
+
+  /* Earth Observation Accents: Ember Terracotta & Chaparral Teal */
+  --accent: #c0441a;
+  --accent-hover: #9e3512;
+  --accent-soft: #e06d44;
+  --accent-wash: rgba(192, 68, 26, 0.1);
+  --accent-glow: rgba(192, 68, 26, 0.28);
+
+  --sage: #245c4b;
+  --sage-wash: rgba(36, 92, 75, 0.11);
+
+  --topo-line: rgba(36, 92, 75, 0.11);
+  --topo-warm: rgba(192, 68, 26, 0.13);
+  --nav-bg: rgba(246, 243, 236, 0.82);
+  --shadow-soft: 0 20px 50px -24px rgba(23, 22, 20, 0.18);
+  --shadow-card: 0 12px 32px -18px rgba(23, 22, 20, 0.14);
+}
+
+[data-theme="dark"] {
+  /* Dark Mode — Nocturnal Earth Observatory (Default) */
+  --bg: #0c0e0d;
+  --bg-band: #111412;
+  --surface: #151917;
+  --surface-elevated: #1b201d;
+  --surface-subtle: #202522;
+
+  --rule: rgba(240, 236, 227, 0.09);
+  --rule-strong: rgba(240, 236, 227, 0.2);
+
+  --ink: #f3efe6;
+  --ink-secondary: #b6b1a6;
+  --ink-muted: #848076;
+
+  --accent: #e86f42;
+  --accent-hover: #f5865b;
+  --accent-soft: #ff9c75;
+  --accent-wash: rgba(232, 111, 66, 0.14);
+  --accent-glow: rgba(232, 111, 66, 0.36);
+
+  --sage: #5ec2a0;
+  --sage-wash: rgba(94, 194, 160, 0.13);
+
+  --topo-line: rgba(94, 194, 160, 0.11);
+  --topo-warm: rgba(232, 111, 66, 0.16);
+  --nav-bg: rgba(12, 14, 13, 0.8);
+  --shadow-soft: 0 28px 64px -24px rgba(0, 0, 0, 0.78);
+  --shadow-card: 0 16px 38px -18px rgba(0, 0, 0, 0.65);
+}

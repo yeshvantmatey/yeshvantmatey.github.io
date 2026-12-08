@@ -1,18 +1,393 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="dark">
 <head>
-    <title>Yeshvant Matey</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yeshvant Matey — Wildfire AI, Earth Observation &amp; Control</title>
+  <meta
+    name="description"
+    content="Yeshvant Matey — PhD Candidate at UC San Diego building satellite-to-decision AI, 3D physics-based fire simulation, calibrated uncertainty quantification, and closed-loop suppression control."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/theme.css?v=20261208s" />
+  <link rel="stylesheet" href="css/styles.css?v=20261208s" />
+  <link rel="stylesheet" href="css/components.css?v=20261208t" />
+  <link rel="stylesheet" href="css/sections.css?v=20261208s" />
 </head>
-
 <body>
-    <h1>Yeshvant Matey</h1>
+  <!-- Glassmorphic Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#overview" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Yeshvant Matey</span>
+        <span class="brand-coord">32.88&deg;N &middot; 117.23&deg;W</span>
+      </a>
 
-    <h2>Research Engineer · AI/ML · Simulation · Controls & Optimization</h2>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#overview" class="active">Overview</a></li>
+          <li><a href="#demos">Live Lab</a></li>
+          <li><a href="#projects">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#experience">Journey</a></li>
+          <li><a href="#cv-contact">Contact</a></li>
+        </ul>
+      </nav>
 
-    <p>
-        PhD Researcher at UC San Diego working on computational methods
-        for wildfire prediction and decision support.
-    </p>
+      <div class="nav-actions">
+        <a
+          class="nav-cv-btn"
+          href="assets/cv/Yeshvant_Matey_CV.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >CV (PDF) &nearr;</a>
+
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle light mode"
+          title="Switch between Nocturnal Observatory and Field Atlas light themes"
+        >
+          <svg id="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          id="mobile-menu-btn"
+          class="icon-btn mobile-menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero: Bold Positioning + Interactive Visual Showcase -->
+    <section id="overview" class="hero">
+      <div class="hero-atlas-art" aria-hidden="true">
+        <svg viewBox="0 0 1440 760" fill="none" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="emberGlow" cx="76%" cy="22%" r="48%">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.16" />
+              <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="sageWash" cx="16%" cy="78%" r="44%">
+              <stop offset="0%" stop-color="var(--sage)" stop-opacity="0.13" />
+              <stop offset="100%" stop-color="var(--sage)" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="1440" height="760" fill="url(#emberGlow)" />
+          <rect width="1440" height="760" fill="url(#sageWash)" />
+          <g stroke="var(--topo-line)" stroke-width="1.15">
+            <path d="M-90 640 C 170 520, 390 640, 690 525 C 990 410, 1180 530, 1540 370" />
+            <path d="M-90 580 C 195 465, 425 580, 720 465 C 1015 350, 1210 470, 1540 305" />
+            <path d="M-90 520 C 220 405, 460 520, 750 405 C 1040 290, 1240 410, 1540 240" />
+            <path d="M-90 460 C 250 345, 495 455, 785 340 C 1070 225, 1275 345, 1540 175" />
+          </g>
+          <g stroke="var(--topo-warm)" stroke-width="1">
+            <ellipse cx="1140" cy="210" rx="260" ry="112" transform="rotate(-8 1140 210)" />
+            <ellipse cx="1140" cy="210" rx="185" ry="76" transform="rotate(-8 1140 210)" />
+            <ellipse cx="1140" cy="210" rx="115" ry="46" transform="rotate(-8 1140 210)" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              <span>PhD Candidate &middot; UC San Diego &middot; <a class="hero-badge-link" href="https://scil.ucsd.edu/" target="_blank" rel="noopener noreferrer">SCIL Lab &nearr;</a></span>
+            </div>
+
+            <h1 class="hero-title">
+              Closing the loop on <em>wildfire</em>—from orbit to active suppression.
+            </h1>
+
+            <p class="hero-lead">
+              I build <strong>satellite-to-decision AI</strong> combining Earth observation, 3D physics-based fire simulation, calibrated uncertainty quantification, and receding-horizon control for prescribed fire, community protection, and live wildfire response.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#demos" class="btn btn-primary">Launch Live 3D Lab &darr;</a>
+              <a href="#projects" class="btn btn-secondary">Explore 7 Projects</a>
+            </div>
+
+            <div class="hero-meta-links">
+              <a href="mailto:ymatey@ucsd.edu">ymatey@ucsd.edu</a>
+              <span>&middot;</span>
+              <a href="https://github.com/yeshvantmatey" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+              <span>&middot;</span>
+              <a href="https://scholar.google.com/citations?user=Uw1yTUgAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar &nearr;</a>
+              <span>&middot;</span>
+              <a href="https://www.linkedin.com/in/yeshvant-matey" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+              <span>&middot;</span>
+              <a href="https://scil.ucsd.edu/" target="_blank" rel="noopener noreferrer">SCIL Lab &nearr;</a>
+            </div>
+          </div>
+
+          <aside class="hero-portrait-col" aria-label="Portrait and advisors">
+            <div class="portrait-frame">
+              <img src="assets/images/headshot.jpg" alt="Portrait of Yeshvant Matey" />
+            </div>
+            <p class="portrait-caption">
+              <strong>Yeshvant Matey</strong>
+              Advised by
+              <a class="inline-person-link" href="https://maeresearch.ucsd.edu/callafon/" target="_blank" rel="noopener noreferrer">Prof. Raymond de Callafon</a>
+              &amp;
+              <a class="inline-person-link" href="https://scil.ucsd.edu/ilkay" target="_blank" rel="noopener noreferrer">Dr. Ilkay Altintas</a>
+              (<a class="inline-person-link" href="https://scholar.google.com/citations?user=PiGurmAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>)
+              &middot;
+              <a class="inline-person-link" href="https://scil.ucsd.edu/" target="_blank" rel="noopener noreferrer">SCIL Lab</a>,
+              La Jolla, CA.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Arc: One Cohesive Story Across Three Pillars -->
+    <section id="arc" class="arc-section" aria-label="Research narrative arc">
+      <div class="container">
+        <div class="arc-header">
+          <div>
+            <p class="section-kicker">The Research Story</p>
+            <h2 class="section-title">One Closed Loop Across Three Pillars</h2>
+          </div>
+          <p class="section-desc" style="margin:0; max-width:46ch;">
+            From satellite data quality and risk modeling to closed-loop suppression—click any pillar to filter the projects below.
+          </p>
+        </div>
+
+        <div class="arc-grid">
+          <button type="button" class="arc-card" data-arc-filter="earth-obs">
+            <div class="arc-step">
+              <span>01 &middot; Earth Observation &amp; Predictive ML</span>
+              <span class="arc-step-arrow">&rarr;</span>
+            </div>
+            <h3>Satellite Reliability, Live Perimeters &amp; Fireline Outcomes</h3>
+            <p>
+              Auditing missing satellite labels that blind fire-spread models, reconstructing hourly VIIRS/MODIS/GOES perimeters with calibrated uncertainty bands, and predicting whether containment firelines hold across 304k Western U.S. records.
+            </p>
+            <span class="arc-venues">WACV 2027 Accepted &middot; AIES Under Review &middot; 15-Fire Replay</span>
+          </button>
+
+          <button type="button" class="arc-card" data-arc-filter="physics-sim">
+            <div class="arc-step">
+              <span>02 &middot; Physics Simulation &amp; WUI Risk</span>
+              <span class="arc-step-arrow">&rarr;</span>
+            </div>
+            <h3>Prescribed-Fire Ensembles &amp; Community Exposure Mapping</h3>
+            <p>
+              Running large-scale 3D QUIC-Fire, BurnPro3D, and FARSITE ensembles to quantify prescribed-fire sensitivity, guide cost-aware fuel treatments, index WUI boundary threats, and map landscape burn probability and 2 m parcel risk.
+            </p>
+            <span class="arc-venues">Fire 2026 &middot; Fire 2025 &middot; ICCS 2024 &middot; Fire Under Review &middot; Opal AI</span>
+          </button>
+
+          <button type="button" class="arc-card" data-arc-filter="control-opt">
+            <div class="arc-step">
+              <span>03 &middot; Decision Support &amp; Control</span>
+              <span class="arc-step-arrow">&rarr;</span>
+            </div>
+            <h3>Active Wildfire Suppression &amp; Real-Time Control Systems</h3>
+            <p>
+              Formulating active wildfire containment as finite-action Scenario Model Predictive Control under uncertain weather forecasts—grounded in system identification, SLAM state estimation, and industrial engine controls.
+            </p>
+            <span class="arc-venues">IEEE eScience 2026 Poster &middot; Journal Paper in Progress &middot; UCSD &amp; Industry</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Interactive Lab (Moved Front & Center!) -->
+    <section id="demos" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Interactive Lab &middot; Live in Browser</p>
+          <h2 class="section-title">Play With the Real Simulations &amp; Replays</h2>
+          <p class="section-desc">
+            Three real datasets compressed up to 99.85% for instant browser interaction—orbit the 3D Pacific Palisades Micro-Hazard Digital Twin, scrub 47 days of the Caldor Fire, or watch closed-loop 3D WebGL suppression unfold in real time.
+          </p>
+        </div>
+
+        <div id="demo-tabs" class="demo-tabs" role="tablist" aria-label="Select interactive demo"></div>
+
+        <figure class="demo-figure" style="margin:0;">
+          <div class="demo-caption-head">
+            <div>
+              <h3 id="demo-title">Loading interactive workbench...</h3>
+              <p id="demo-subtitle"></p>
+            </div>
+          </div>
+
+          <div class="demo-stage">
+            <canvas id="demo-canvas" aria-label="Interactive wildfire simulation demo canvas"></canvas>
+            <canvas id="demo-webgl-canvas" aria-label="Interactive 3D WebGL wildfire suppression simulation canvas" style="display: none;"></canvas>
+            <div id="demo-stage-hud" class="demo-stage-hud" style="display: none;"></div>
+            <video id="demo-video" controls muted loop style="display: none;"></video>
+          </div>
+
+          <div id="demo-telemetry" class="demo-telemetry" aria-live="polite"></div>
+
+          <div class="demo-controls">
+            <div class="demo-transport">
+              <button id="demo-play-btn" type="button" class="btn btn-primary btn-sm" aria-pressed="false">Play</button>
+              <button id="demo-step-back" type="button" class="btn btn-secondary btn-sm" title="Step backward">&laquo;</button>
+              <button id="demo-step-fwd" type="button" class="btn btn-secondary btn-sm" title="Step forward">&raquo;</button>
+              <button id="demo-reset-btn" type="button" class="btn btn-ghost btn-sm">Reset</button>
+            </div>
+
+            <div class="demo-scrubber-wrap">
+              <label for="demo-scrubber" class="sr-only">Simulation timeline</label>
+              <input id="demo-scrubber" type="range" min="0" max="72" value="18" />
+              <span id="demo-time-label" class="demo-time-label mono">T+18h / 72h</span>
+            </div>
+
+            <select id="demo-speed" class="demo-speed-select" aria-label="Playback speed">
+              <option value="0.5">0.5x</option>
+              <option value="1" selected>1.0x</option>
+              <option value="2">2.0x</option>
+            </select>
+          </div>
+
+          <div class="demo-meta-bar">
+            <div id="demo-layers" class="demo-layers" aria-label="Demo layers"></div>
+            <div id="demo-legend" class="demo-legend" aria-label="Legend"></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Research Showcase: Asymmetric Bento Exhibition Grid -->
+    <section id="projects" class="section section--band reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Selected Research &middot; 7 Deep Dives</p>
+          <h2 class="section-title">Projects, Core Findings &amp; Open Artifacts</h2>
+          <p class="section-desc">
+            Click any project card to open the full multi-track case study with high-resolution figures, BibTeX citations, and public code or dataset archives.
+          </p>
+        </div>
+
+        <div id="project-filters" class="filter-bar" role="group" aria-label="Filter projects by research area"></div>
+        <div id="projects-list" class="bento-grid"></div>
+      </div>
+    </section>
+
+    <!-- Publications & Manuscripts -->
+    <section id="publications" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Bibliography &middot; Peer-Reviewed &amp; In Review</p>
+          <h2 class="section-title">Publications &amp; Manuscripts</h2>
+          <p class="section-desc">
+            Journal articles, conference proceedings, posters, and active manuscripts—with direct links to papers, code repositories, Zenodo archives, and 1-click BibTeX.
+          </p>
+        </div>
+
+        <div class="pub-toolbar">
+          <div id="pub-filters" class="filter-bar" role="group" aria-label="Filter publications"></div>
+          <div class="pub-search-wrap">
+            <label for="pub-search" class="sr-only">Search publications</label>
+            <input id="pub-search" class="pub-search-input" type="search" placeholder="Search title, venue, or year..." />
+          </div>
+        </div>
+
+        <span id="pub-count" class="pub-count mono"></span>
+        <div id="publications-list" class="publications-list"></div>
+      </div>
+    </section>
+
+    <!-- Journey, Experience & Technical Stack -->
+    <section id="experience" class="section section--band reveal">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Journey &amp; Credentials</p>
+          <h2 class="section-title">Education, Industry &amp; Teaching</h2>
+          <p class="section-desc">
+            Doctoral research at UC San Diego alongside applied engineering across wildfire AI, hydrogen controls, thermal modeling, and large industrial power systems.
+          </p>
+        </div>
+
+        <div class="org-trust-bar" aria-label="Institutions and companies">
+          <span class="org-trust-label">Built at</span>
+          <a class="org-chip org-chip--link" href="https://scil.ucsd.edu/" target="_blank" rel="noopener noreferrer">UC San Diego &middot; SCIL Lab &nearr;</a>
+          <span class="org-chip">Opal AI</span>
+          <span class="org-chip">Newlight Marine</span>
+          <span class="org-chip">MathWorks</span>
+          <span class="org-chip">Caterpillar</span>
+          <span class="org-chip">NITK Surathkal</span>
+        </div>
+
+        <div id="exp-filters" class="filter-bar" role="group" aria-label="Filter experience ledger"></div>
+        <div id="experience-timeline" class="ledger"></div>
+
+        <h3 class="skills-subheading">Technical Stack &amp; Methods</h3>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Closing CTA Banner: CV & Contact -->
+    <section id="cv-contact" class="section reveal">
+      <div class="container">
+        <div id="cv-contact-grid" class="cv-contact-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Yeshvant Matey</span>
+      <span class="mono">La Jolla, California &middot; 32.8801&deg; N, 117.2340&deg; W</span>
+    </div>
+  </footer>
+
+  <!-- Editorial Case-Study Modal -->
+  <div id="project-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project summary and results">
+    <div class="modal-dialog">
+      <button id="project-modal-close" type="button" class="icon-btn modal-close" aria-label="Close project details">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/data/publications.js?v=20261208s"></script>
+  <script src="js/data/projects.js?v=20261208s"></script>
+  <script src="js/data/experience.js?v=20261208s"></script>
+  <script src="js/data/palisades3d.js?v=20261208s"></script>
+  <script src="js/data/caldor2021.js?v=20261208s"></script>
+  <script src="js/data/mpc3d.js?v=20261208s"></script>
+  <script src="js/mpc-webgl.js?v=20261208s"></script>
+  <script src="js/demos.js?v=20261208s"></script>
+  <script src="js/projects-ui.js?v=20261208t"></script>
+  <script src="js/publications-ui.js?v=20261208s"></script>
+  <script src="js/experience-ui.js?v=20261208s"></script>
+  <script src="js/main.js?v=20261208s"></script>
 </body>
 </html>

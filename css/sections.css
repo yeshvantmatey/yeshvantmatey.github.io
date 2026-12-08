@@ -1,0 +1,524 @@
+/* ==========================================================================
+   Publications, Journey Ledger, Technical Stack Pills & Bold Closing Banner
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Publications — Clean Scannable Bibliography with Venue Badges
+   -------------------------------------------------------------------------- */
+.pub-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.pub-toolbar .filter-bar {
+  margin-bottom: 0;
+  flex: 1;
+}
+
+.pub-search-wrap {
+  min-width: 220px;
+  max-width: 300px;
+  width: 100%;
+}
+
+.pub-search-input {
+  width: 100%;
+  padding: 8px 14px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.pub-search-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.pub-search-input:focus {
+  border-color: var(--accent);
+}
+
+.pub-count {
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+  margin: 10px 0 12px;
+  display: block;
+}
+
+.publications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pub-entry {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 20px;
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.pub-entry:hover {
+  border-color: var(--rule-strong);
+  transform: translateY(-1px);
+}
+
+.pub-year-col {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--accent);
+  padding-top: 3px;
+}
+
+.pub-status-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 6px;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ink-muted);
+}
+
+.status-dot--accepted {
+  background: var(--accent);
+}
+
+.status-dot--published {
+  background: var(--sage);
+}
+
+.pub-title {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 400;
+  line-height: 1.28;
+  margin: 0 0 6px;
+  color: var(--ink);
+}
+
+.pub-authors {
+  margin: 0 0 4px;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+}
+
+.pub-author-self {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.pub-venue {
+  margin: 0 0 12px;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.pub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.pub-action-link {
+  all: unset;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.pub-action-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.bibtex-drawer {
+  margin: 14px 0 0;
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-band);
+  border-left: 2px solid var(--accent);
+  font-size: 0.75rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  color: var(--ink);
+}
+
+/* --------------------------------------------------------------------------
+   Institution & Industry Trust Bar
+   -------------------------------------------------------------------------- */
+.org-trust-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.org-trust-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-right: 6px;
+}
+
+.org-chip {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--rule);
+  background: var(--surface);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-secondary);
+}
+
+.org-chip--link {
+  border-color: var(--rule-strong);
+  color: var(--ink);
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.org-chip--link:hover {
+  border-color: var(--accent);
+  background: var(--accent-wash);
+  color: var(--accent);
+}
+
+/* --------------------------------------------------------------------------
+   Journey & Credentials — Grouped Chronological Cards
+   -------------------------------------------------------------------------- */
+.ledger {
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+  margin-bottom: 56px;
+}
+
+.ledger-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ledger-group-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.ledger-group-title {
+  font-family: var(--font-serif);
+  font-size: 1.42rem;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--ink);
+}
+
+.ledger-group-note {
+  margin: 4px 0 0;
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.ledger-group-count {
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.ledger-group-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ledger-row {
+  display: grid;
+  grid-template-columns: 225px minmax(0, 1fr);
+  gap: 24px;
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  transition: border-color 0.2s ease;
+}
+
+.ledger-row:hover {
+  border-color: var(--rule-strong);
+}
+
+.ledger-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-right: 16px;
+  border-right: 1px solid var(--rule);
+}
+
+.ledger-period {
+  font-size: var(--text-xs);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.ledger-subperiod {
+  font-size: 0.7rem;
+  color: var(--ink-secondary);
+  line-height: 1.45;
+  margin-bottom: 2px;
+}
+
+.ledger-type {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sage);
+}
+
+.ledger-location {
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.ledger-role {
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  font-weight: 400;
+  line-height: 1.24;
+  margin: 0 0 3px;
+  color: var(--ink);
+}
+
+.ledger-org {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.ledger-advisors {
+  margin: 0 0 10px;
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.ledger-summary {
+  margin: 0 0 10px;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+  max-width: 68ch;
+}
+
+.ledger-details summary {
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  user-select: none;
+  list-style: none;
+}
+
+.ledger-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.ledger-details summary:hover {
+  color: var(--accent);
+}
+
+.ledger-details ul {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 7px;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+  max-width: 68ch;
+}
+
+.ledger-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+/* --------------------------------------------------------------------------
+   Technical Stack — Scannable Pill Cards
+   -------------------------------------------------------------------------- */
+.skills-subheading {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 400;
+  margin: 0 0 18px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.skill-card {
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+}
+
+.skill-group-title {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin: 0 0 12px;
+}
+
+.skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.skill-pill {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-subtle);
+  border: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--ink-secondary);
+}
+
+/* --------------------------------------------------------------------------
+   Bold Closing Banner — CV & Contact
+   -------------------------------------------------------------------------- */
+.cv-contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(24px, 4.5vw, 48px);
+  padding: clamp(28px, 4vw, 42px);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 12% 20%, var(--accent-wash), transparent 55%),
+    radial-gradient(circle at 88% 85%, var(--sage-wash), transparent 55%),
+    var(--surface);
+  border: 1px solid var(--rule-strong);
+  box-shadow: var(--shadow-soft);
+  align-items: start;
+}
+
+.closing-block h3 {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 400;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+
+.closing-desc {
+  margin: 0 0 22px;
+  font-size: var(--text-base);
+  color: var(--ink-secondary);
+  max-width: 48ch;
+}
+
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+  color: var(--ink);
+  font-size: var(--text-sm);
+}
+
+.contact-row:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+a.contact-row:hover {
+  color: var(--accent);
+}
+
+.contact-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ink-muted);
+}
+
+.contact-value {
+  font-weight: 500;
+  text-align: right;
+}
+
+@media (max-width: 780px) {
+  .pub-entry,
+  .ledger-row,
+  .skills-grid,
+  .cv-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .ledger-left {
+    padding-right: 0;
+    padding-bottom: 10px;
+    border-right: none;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .ledger-group-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
