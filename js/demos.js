@@ -474,9 +474,9 @@
       id: "palisades-3d",
       type: "canvas3d",
       shortTitle: "3D Palisades WUI Digital Twin (Low-Memory)",
-      title: "Interactive 3D Pacific Palisades WUI Digital Twin (DEM · Fuel Canopy · Buildings · Hydrants)",
+      title: "Interactive 3D Pacific Palisades Fire-Hazard Twin (Terrain · Canopy · Homes · Hydrants)",
       subtitle:
-        "Real Pacific Palisades 3D scene extracted from 96+ MB Plotly WebGL exports (3D_view.html, MHI.html, aspect DEM) and compressed 99.85% into a 142 KB interactive canvas: 704×936 topography, 3D FastFuels canopy voxels (801k → 1.7k), 3D buildings (313k → 1.35k), paved roads, and all 53 LADWP fire hydrants. Drag to orbit/tilt, press Play to rotate, or toggle 3D scene layers below.",
+        "Real 3D map of Pacific Palisades compressed 99.85% from 96+ MB exports into 142 KB: Micro-Hazard Index (MHI — local fire-hazard score), canyon terrain, 3D fuel canopy, 3D buildings, paved roads, and all 53 LADWP fire hydrants. Drag to rotate or tilt, press Play to orbit, or switch layers below.",
       maxStep: 360,
       stepUnit: "°",
       stepRate: 22,
@@ -495,19 +495,19 @@
         { key: "roads", label: "Paved Roads" },
         { key: "hydrants", label: "Fire Hydrants (53)" },
         { key: "exag2x", label: "2.3× Vertical Relief" },
-        { key: "wireframe", label: "DEM Mesh Grid" }
+        { key: "wireframe", label: "Terrain Grid" }
       ],
       surfaceChoices: [
         { key: "mhi", label: "Micro-Hazard Index (MHI)" },
-        { key: "topo", label: "3D Digital Twin (Topo)" },
-        { key: "aspect", label: "Terrain Aspect (°)" },
-        { key: "slope", label: "Terrain Slope (°)" }
+        { key: "topo", label: "Elevation (Topo)" },
+        { key: "aspect", label: "Slope Direction (Aspect)" },
+        { key: "slope", label: "Slope Steepness (°)" }
       ],
       legend: [
-        { color: "#2d7440", label: "3D FastFuels Canopy (Density)" },
-        { color: "#c94c24", label: "3D Extruded Buildings" },
-        { color: "#32302d", label: "Paved Road Network" },
-        { color: "#f5b700", label: "LADWP Fire Hydrants (53)" }
+        { color: "#2d7440", label: "3D Vegetation Canopy" },
+        { color: "#c94c24", label: "3D Buildings" },
+        { color: "#32302d", label: "Paved Roads" },
+        { color: "#f5b700", label: "Fire Hydrants (53)" }
       ],
       getTelemetry(step) {
         const ds = window.PortfolioData && window.PortfolioData.palisades3d;
@@ -527,9 +527,9 @@
       id: "perimeter-replay",
       type: "canvas",
       shortTitle: "Caldor 2021 Hour-by-Hour Replay (Compressed)",
-      title: "Caldor Fire (2021) — Real-Time Satellite Perimeters & Calibrated Uncertainty Replay",
+      title: "Caldor Fire (2021) — Hourly Satellite Fire Outlines & Uncertainty Bands",
       subtitle:
-        "Real Caldor Fire 2021 replay (best-scoring fire, 0.91 whole-outline IoU) compressed 96% from a 10 MB Leaflet overlay into a 411 KB offline-ready canvas. Compare our hourly real-time outline and calibrated 50%/80% uncertainty bands against all 45 NIROPS aircraft flights, NASA FEDS, GOFER, and CAL FIRE FRAP. (Work in progress; raw detections & unpublished method internals omitted.)",
+        "Real 47-day replay of California's 2021 Caldor Fire (best-scoring fire: 0.91 IoU map overlap), compressed 96% from 10 MB into 411 KB. Compare our hourly satellite outline and calibrated 50%/80% uncertainty bands against 45 night-time aircraft maps (NIROPS), NASA FEDS, GOFER, and the final CAL FIRE perimeter. (Work in progress; raw detections & unpublished method internals omitted.)",
       maxStep: 1126,
       stepUnit: "h",
       stepRate: 52,
@@ -543,19 +543,19 @@
         finalPerim: true
       },
       layerDefs: [
-        { key: "bands", label: "80% & 50% UQ Bands" },
-        { key: "nirops", label: "NIROPS Aircraft (45 Flights)" },
+        { key: "bands", label: "80% & 50% Uncertainty Bands" },
+        { key: "nirops", label: "Aircraft Maps (45 NIROPS)" },
         { key: "feds", label: "NASA FEDS (12-hr)" },
-        { key: "gofer", label: "GOFER (GOES Hourly)" },
+        { key: "gofer", label: "GOFER (Hourly GOES)" },
         { key: "lookback", label: "Looking Back (All Data)" },
-        { key: "finalPerim", label: "CAL FIRE FRAP Final" }
+        { key: "finalPerim", label: "Final CAL FIRE Outline" }
       ],
       legend: [
         { color: "#9333ea", label: "Our Real-Time Outline" },
-        { color: "rgba(168, 85, 247, 0.36)", label: "50% & 80% UQ Bands" },
-        { color: "#65a30d", label: "NIROPS Aircraft Reference" },
+        { color: "rgba(168, 85, 247, 0.36)", label: "50% & 80% Uncertainty Bands" },
+        { color: "#65a30d", label: "Aircraft Map (NIROPS)" },
         { color: "#06b6d4", label: "NASA FEDS (12-hr)" },
-        { color: "#e11d48", label: "GOFER Combined" },
+        { color: "#e11d48", label: "GOFER (GOES)" },
         { color: "#d97706", label: "Looking Back (All Data)" }
       ],
       getTelemetry(step) {
@@ -589,9 +589,9 @@
             : "Awaiting 1st flight";
 
         return [
-          { label: "Incident Clock", value: `${utcStr}` },
+          { label: "Fire Clock", value: `${utcStr}` },
           { label: "Real-Time + 80% Band", value: rtText },
-          { label: "Latest NIROPS Flight", value: nirText },
+          { label: "Latest Aircraft Map", value: nirText },
           { label: "Caldor Score · Size", value: "0.91 IoU · 411 KB (96% smaller)" }
         ];
       },
@@ -891,10 +891,10 @@
     {
       id: "mpc-suppression",
       type: "webgl3d",
-      shortTitle: "3D Scenario MPC Suppression (WebGL GPU)",
-      title: "Closed-Loop 3D Scenario MPC Active Suppression (FARSITE GPU Replay)",
+      shortTitle: "3D Firefighting Plan Replay (WebGL)",
+      title: "3D Hourly Firefighting Plan Replay (Scenario MPC · FARSITE WebGL)",
       subtitle:
-        "Sanitized 3D WebGL replay across three consecutive hourly control steps (T+0 to T+180 min) on real fuel-mapped terrain: compare advancing no-action growth against closed-loop ground line construction, helicopter retardant drops, and avoided burn. Drag to orbit, scroll to zoom, Shift-drag to pan, or press Play. (Internal decision-evidence layers and solver details omitted.)",
+        "Interactive 3D WebGL replay across three hourly replanning steps (0 to 180 min) on real fuel-mapped terrain: compare uncontained fire growth (orange) against controlled growth (red), cyan ground lines, helicopter retardant drops, and avoided burn (green). Drag to orbit, scroll to zoom, Shift-drag to pan, or press Play. (Unpublished internal decision layers omitted.)",
       maxStep: 180,
       stepUnit: "m",
       stepRate: 14,
@@ -947,10 +947,10 @@
                   ? "Same-Clock Comparison"
                   : "Avoided Burn Outcome";
         return [
-          { label: "Control Step", value: `Step ${stepIdx + 1} / 3 (T+${localMin}m)` },
-          { label: "Active Mode", value: opsLabels[stepIdx] },
-          { label: "Cycle Phase", value: phase },
-          { label: "3D GPU Engine", value: "WebGL · Drag to Orbit" }
+          { label: "Planning Step", value: `Step ${stepIdx + 1} / 3 (T+${localMin}m)` },
+          { label: "Active Strategy", value: opsLabels[stepIdx] },
+          { label: "Step Phase", value: phase },
+          { label: "3D Controls", value: "Drag to Orbit · Scroll Zoom" }
         ];
       }
     }
@@ -970,21 +970,21 @@
     const TAB_META = {
       "palisades-3d": {
         thumb: "assets/figures/proj05_palisades_3d_preview.png",
-        kicker: "3D MHI · 142 KB",
-        name: "Palisades 3D Digital Twin",
+        kicker: "3D Hazard Map · 142 KB",
+        name: "Palisades 3D Fire Twin",
         sub: "Drag to orbit · 53 Hydrants"
       },
       "perimeter-replay": {
         thumb: "assets/figures/proj02_fig4_live_maps.png",
-        kicker: "46.9-Day Replay · 411 KB",
-        name: "Caldor 2021 Uncertainty",
-        sub: "Hourly outlines vs. 45 NIROPS"
+        kicker: "47-Day Replay · 411 KB",
+        name: "Caldor 2021 Fire Map",
+        sub: "Hourly satellite vs. aircraft"
       },
       "mpc-suppression": {
         thumb: "assets/figures/proj06_spatial_comparison.png",
-        kicker: "WebGL 3D GPU · 380 KB",
-        name: "3D Scenario MPC Control",
-        sub: "Crews & helicopters vs. no-action"
+        kicker: "3D WebGL · 380 KB",
+        name: "3D Firefighting Plan",
+        sub: "Crews & helicopters vs. no action"
       }
     };
 

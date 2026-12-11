@@ -67,14 +67,14 @@ window.PortfolioData.timeline = [
       }
     ],
     summary:
-      "Doctoral research in wildfire observation, physics-based simulation, and prediction for decision support under uncertainty.",
+      "PhD research combining satellite imagery, 3D physics-based fire simulation, machine learning, and control theory to improve wildfire planning and response under uncertainty.",
     highlights: [
-      "Graduate Student Researcher, SCIL Lab (Oct 2023 – Present): Connecting Earth observation, physics-based fire simulation (QUIC-Fire, BurnPro3D, FARSITE), machine learning, uncertainty quantification, and constrained control across prescribed-fire planning, WUI community protection, and active suppression.",
-      "Early Graduate Research (Nov 2022 – Dec 2023): Campus microgrid non-intrusive load monitoring (DER Connect), visual-inertial mobile robot SLAM (Particle Filter & EKF), and experimental system identification for active vibration control.",
+      "Graduate Student Researcher, SCIL Lab (Oct 2023 – Present): Connecting satellite data, 3D fire simulators (QUIC-Fire, BurnPro3D, FARSITE), machine learning, uncertainty quantification, and hourly replanning control across controlled burns, community protection, and live wildfire response.",
+      "Early Graduate Research (Nov 2022 – Dec 2023): Campus smart-grid appliance recognition (NILM on DER Connect), GPS-free mobile robot mapping (Particle Filter & EKF SLAM), and data-driven modeling for active vibration control.",
       "Core Graduate Coursework: Nonlinear Control Systems, Optimal Control, Model Predictive Control, System Identification, Probabilistic Reasoning & Learning, Numerical Methods, Optimization, and Random Processes."
     ],
     links: [
-      { label: "Wildfire Research (Chapter I)", href: "#projects" },
+      { label: "Wildfire Research", href: "#projects" },
       { label: "Early UCSD Projects (Project 07)", projectId: "controls-robotics-energy" },
       { label: "SCIL Lab", href: "https://scil.ucsd.edu/", external: true }
     ]
@@ -111,7 +111,7 @@ window.PortfolioData.timeline = [
     location: "Los Angeles, CA",
     period: "Jan 2026 – Apr 2026",
     summary:
-      "Landscape-scale wildfire risk modeling, automated FARSITE/FlamMap Burn Probability Index (BPI) ensembles, historical fire-spread verification, and ML ignition probability modeling for Southern California WUI communities.",
+      "Built automated Python pipelines running 21,000+ wildfire simulations (FARSITE/FlamMap) to map regional burn probability, verify historical fire accuracy, and predict ignition risk across Southern California neighborhoods.",
     highlights: [
       "Built automated Python ingestion and orchestration pipelines for LANDFIRE fuels, terrain, and HRRR weather grids with temporal alignment, spatial reprojection, arrival contours, and stakeholder risk layers.",
       "Implemented Latin Hypercube Sampling (LHS) workflows driving 21,000+ FARSITE/FlamMap simulations across wind and fuel-moisture parameter space to produce spatially resolved Burn Probability Index (BPI) maps.",
@@ -131,7 +131,7 @@ window.PortfolioData.timeline = [
     location: "Oakland, CA",
     period: "Apr 2025 – Aug 2025",
     summary:
-      "Real-time multi-sensor data acquisition, hydrogen injection operator interface, fault diagnostics, and Phase-II embedded controller evaluation for a hydrogen internal combustion engine test cell.",
+      "Built real-time sensor data collection, a Python operator interface, automated fault detection, and embedded controller evaluations for a hydrogen internal combustion engine test cell.",
     highlights: [
       "Developed a MATLAB/Simulink and NI-DAQmx acquisition and control system integrating pressure, temperature, FTIR, cylinder pressure, solenoid, and encoder signals via NI cDAQ modules (9205, 9213) across steady-state and transient engine testing.",
       "Built a Python operator UI (Tkinter + NI-DAQmx + Modbus) for hydrogen injection control featuring live telemetry, synchronized logging, safety interlocks, and configurable alarms for unattended operation.",
@@ -148,7 +148,7 @@ window.PortfolioData.timeline = [
     location: "Novi, MI",
     period: "Jun 2023 – Sep 2023",
     summary:
-      "Automated heat-exchanger parametrization workflows translating manufacturer specification sheets into validated Simscape Fluids thermal system models.",
+      "Automated turning 50+ manufacturer heat-exchanger datasheets into validated Simscape Fluids thermal simulation models via a custom MATLAB tool.",
     highlights: [
       "Mapped thermal and hydraulic performance specifications from 50+ manufacturer datasheets spanning multiple heat-exchanger types and operating ranges into Simscape Fluids block parameters, establishing a reusable reference database.",
       "Built a MATLAB GUI tool paired with an embedded Simscape validation test harness comparing predicted vs. rated thermal performance across datasheet operating points."
@@ -163,7 +163,7 @@ window.PortfolioData.timeline = [
     location: "Bengaluru, India",
     period: "Jul 2019 – Aug 2022",
     summary:
-      "Three years developing Simulink engine control logic, automated MIL/SIL verification tooling, digital-twin augmented fault detection, and 1-D powertrain simulations for G3500/G3600 large natural gas engines.",
+      "Three years building Simulink engine-control software, automated simulation testing (MIL/SIL), digital-twin fault detectors, and 1-D powertrain models for large G3500/G3600 natural gas engines.",
     highlights: [
       "Developed and validated Simulink-based engine control logic across combustion, fuel, and air-handling subsystems through model-in-the-loop (MIL) and software-in-the-loop (SIL) test campaigns.",
       "Built MATLAB and Python automation for controller regression verification and combustion-diagnostic log parsing, reducing manual testing effort and accelerating firmware release cycles.",

@@ -799,20 +799,20 @@
       const stepIdx = clampedT >= ds.steps.length * 60 ? ds.steps.length - 1 : Math.floor(clampedT / 60);
       const localMin = clampedT >= ds.steps.length * 60 ? 60 : clampedT - stepIdx * 60;
       const storyT = localMin / 60;
-      let heading = "Avoided Burn Comparison";
-      let sub = "Green highlights cells burned under no-action but avoided under closed-loop suppression";
+      let heading = "Avoided Burn Outcome";
+      let sub = "Green highlights ground that burned without action but was saved by the plan";
       if (storyT < 0.12) {
         heading = "Step Start: Fire, Terrain & Barriers";
-        sub = "Initial fire footprint, road network, structures, and prior constructed line";
+        sub = "Current fire footprint, road network, buildings, and prior containment lines";
       } else if (storyT < 0.35) {
-        heading = "Parallel Counterfactual vs. Controlled";
-        sub = "Orange no-action growth and red controlled growth advance from the same clock";
+        heading = "Comparing No-Action vs. Controlled";
+        sub = "Orange no-action growth and red controlled growth advance on the same clock";
       } else if (storyT < 0.68) {
         heading = "Suppression Plan Executing";
-        sub = "Cyan ground line construction and magenta aerial retardant drops deploy in real time";
+        sub = "Cyan ground firelines and magenta helicopter retardant drops deploy in real time";
       } else if (storyT < 0.86) {
         heading = "Same Clock: Controlled vs. No-Action";
-        sub = "Comparing receding-horizon suppression against the matched no-action baseline";
+        sub = "Comparing hourly replanned suppression directly against doing nothing";
       }
       return { stepIdx, localMin: Math.round(localMin), storyT, heading, sub };
     }

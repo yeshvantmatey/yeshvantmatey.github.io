@@ -206,7 +206,7 @@
         <p class="section-kicker" style="margin-bottom:8px;">Open to Collaborations &amp; Research Roles</p>
         <h3>Let's Build What's Next</h3>
         <p class="closing-desc">
-          Interested in research collaborations, wildfire AI &amp; Earth observation discussions, or Research Scientist / Applied AI opportunities? Download my full CV or reach out directly.
+          Interested in research collaborations, wildfire &amp; climate AI, or Research Scientist / ML / Controls Engineering roles? Download my CV or reach out directly.
         </p>
         ${cvBlock}
       </div>

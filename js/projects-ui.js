@@ -216,7 +216,7 @@
 
             <div class="bento-links">
               <button type="button" class="editorial-link" data-open-project="${escapeHtml(project.id)}">
-                Open Deep Dive &rarr;
+                Read Case Study &rarr;
               </button>
 
               ${
@@ -357,19 +357,19 @@
       </div>
 
       <div class="modal-section">
-        <h3 class="modal-section-heading">Core Idea</h3>
+        <h3 class="modal-section-heading">Why It Matters</h3>
         <p style="margin:0; color:var(--ink-secondary);">${escapeHtml(project.deepDive.idea)}</p>
       </div>
 
       <div class="modal-two-col">
         <div class="modal-section">
-          <h3 class="modal-section-heading">Methodology</h3>
+          <h3 class="modal-section-heading">Approach</h3>
           <ul class="modal-list">
             ${project.deepDive.methodology.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
           </ul>
         </div>
         <div class="modal-section">
-          <h3 class="modal-section-heading">Headline Results</h3>
+          <h3 class="modal-section-heading">Key Results</h3>
           <ul class="modal-list modal-list--accent">
             ${project.deepDive.headlineResults.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
           </ul>
@@ -430,7 +430,12 @@
                   <div class="modal-pub-actions">
                     ${
                       pub.url
-                        ? `<a class="editorial-link" href="${escapeHtml(pub.url)}" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>`
+                        ? `<a class="editorial-link" href="${escapeHtml(pub.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pub.urlLabel || (pub.doi ? "DOI" : "Link"))} &nearr;</a>`
+                        : ""
+                    }
+                    ${
+                      pub.posterPdf
+                        ? `<a class="editorial-link" href="${escapeHtml(pub.posterPdf)}" target="_blank" rel="noopener noreferrer">Poster PDF &nearr;</a>`
                         : ""
                     }
                     ${
